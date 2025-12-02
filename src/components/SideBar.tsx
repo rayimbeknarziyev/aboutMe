@@ -9,7 +9,7 @@ export default function SideBar() {
     <div className="sidebar-home">
       <div className="img_wrapper">
         <div className="img">
-          <Image alt="" src="/myImg.jpg" width={260} height={260}></Image>
+          {/* <Image alt="" src="/myImg.jpg" width={260} height={260}></Image> */}
         </div>
         <div className="information">
           <p>Rayimbek N.</p>
